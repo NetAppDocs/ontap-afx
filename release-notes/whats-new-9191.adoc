@@ -124,6 +124,9 @@ a| Beginning with ONTAP 9.19.1, ONTAP adds on-premises support for NFS over TLS 
 | Update
 | Description
 
+| AFX 32-node enterprise support
+a| You can deploy ONTAP AFX clusters at 32-node scale with complete enterprise feature support, matching the capabilities previously available only with smaller AFX deployments. This enables enterprise customers, specifically those running AI/ML training and data pipelines, to build larger and more dense storage clusters without sacrificing enterprise data services. AFX inherits the full range of applicable features from unified ONTAP, such as tiering, data protection, snapshots, and resiliency. NAS and object protocol support--including NFS, SMB, S3, FlexGroup, and FlexCache--has been validated at this scale, along with HA and recovery workflows, to ensure reliable operation as your AFX deployments grow.
+
 | link:../administer/monitor-cluster-performance.html[System Manager support for storage availability zone capacity details.]
 a| You can view your storage availability zone capacity details including space thresholds, space consumed by snapshots, and data reduction in System Manager. You can also set space usage thresholds to the percentage at which you want ONTAP to generate warning and critical alerts.
 
